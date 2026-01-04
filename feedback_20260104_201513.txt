@@ -1,0 +1,13 @@
+URL: https://github.com/edenboh/Mandatory8/blob/main/DailyChallenge.py
+suggestions for improvement:
+- You need to implement the area calculation for the circle.
+- Consider using the `@property` decorator for radius and diameter. This provides a cleaner way to handle the radius and diameter, enforcing consistency.
+- Use the `__lt__` method for sorting, and simplify the comparison methods to directly return the boolean result.
+- The `__lt__` method is missing. Implement it to allow sorting of circles.
+- Remove the duplicated if condition in `__eq__` and implement `__lt__`
+Brief justification:
+- correctness: The code fulfills most of the requirements. It defines a Circle class and implements `__str__`, `__add__`, `__gt__`, and `__eq__`. However, it's missing the area calculation, the use of a decorator for radius/diameter, and the `__lt__` method for sorting. The diameter functionality isn't implemented at all. The `__lt__` method is necessary for sorting. Since some requirements are unmet, the correctness score is 70%.
+- readability: The code is generally readable, but could benefit from comments and more descriptive variable names. The logic in the comparison methods could also be simplified for better readability. The indentation in `__eq__` is also off.
+- performance: The performance is good as the operations are simple. However, the comparison methods can be made more efficient by directly returning the boolean result instead of using if/else statements.
+- security: There are no apparent security concerns with this code.
+
