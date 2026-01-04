@@ -1,0 +1,17 @@
+URL: https://github.com/edenboh/Mandatory8/blob/main/ExercisesXP.py
+suggestions for improvement:
+- Exercise 2 is missing. While the other exercises are implemented, the absence of Exercise 2 reduces the overall completeness.
+- Consider adding docstrings to your functions to improve readability and explain their purpose.
+- For better performance, in exercise 3, you can use `random.choices` instead of a loop to generate the random string.
+Correctness: 90%
+-----
+URL: https://github.com/edenboh/Mandatory8/blob/main/exercise_one.py
+suggestions for improvement:
+- Skipping file (too many comments or blank lines).
+Correctness: N/A%
+-----
+URL: https://github.com/edenboh/Mandatory8/blob/main/func.py
+suggestions for improvement:
+- Skipping file (too many comments or blank lines).
+Correctness: N/A%
+-----
